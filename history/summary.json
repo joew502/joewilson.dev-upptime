@@ -5,18 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/joewilson.dev.ico",
     "slug": "joewilson-dev",
     "status": "down",
-    "uptime": "40.72%",
+    "uptime": "40.68%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 155,
-    "timeDay": 32,
-    "timeWeek": 64,
-    "timeMonth": 55,
+    "timeDay": 45,
+    "timeWeek": 63,
+    "timeMonth": 56,
     "timeYear": 91,
     "dailyMinutesDown": {
-      "2026-12-25": 301,
+      "2026-12-26": 299,
+      "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
@@ -379,8 +380,7 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2025-12-27": 1440,
-      "2025-12-26": 1440
+      "2025-12-27": 1440
     }
   }
 ]
